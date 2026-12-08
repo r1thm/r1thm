@@ -1,6 +1,6 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Jersey+10+Charted&size=40&pause=1000&vCenter=true&width=435&lines=Welcome.+This+is+Thomas+Guo!)](https://git.io/typing-svg)
 <p align="left">
-  <a href="https://cs.uwaterloo.ca/">CS/BBA</a> @ <a href="https://uwaterloo.ca/">uwaterloo</a>
+  <a href="https://cs.uwaterloo.ca/">CS</a> @ <a href="https://uwaterloo.ca/">uwaterloo</a>
 </p>
 <p>currently: machine learning research intern @ <a href=https://www.canada.ca/en/department-national-defence.html> department of national defence </a>, exploring ASR systems, RLHF, ROS2, and inference for UAVs</p>
 <p>contact me: <a href="https://www.linkedin.com/in/thomas-hanxi-guo/">linkedin</a> or thomas.guo@uwaterloo.ca</p>
